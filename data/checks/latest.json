@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T15:16:30Z",
+ "generated": "2026-12-01T15:16:29Z",
  "latest": {
   "boe-autonomico|spain/valencia/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {
     "awaiting_text": 0,
@@ -17,11 +17,11 @@
     "repo": 263,
     "source_in_scope": 268
    },
-   "check_id": "es-boe-autonomico-20261130T151511Z",
+   "check_id": "es-boe-autonomico-20261201T151512Z",
    "commits": null,
    "corpus": "spain/valencia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-11-30T15:15:52Z",
+   "finished": "2026-12-01T15:15:53Z",
    "flags": [
     {
      "detail": "6 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,14 +29,14 @@
     }
    ],
    "gap": 14,
-   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261130T150537Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261201T150536Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 26,
+   "requests": 27,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-30T13:40:05Z",
+   "snapshot": "2026-12-01T12:45:26Z",
    "source": "boe-autonomico",
-   "started": "2026-11-30T15:15:11Z",
+   "started": "2026-12-01T15:15:12Z",
    "unexplained": 0,
    "verify": null
   }
