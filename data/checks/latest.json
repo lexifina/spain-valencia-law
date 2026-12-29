@@ -1,42 +1,42 @@
 {
- "generated": "2026-12-22T15:20:10Z",
+ "generated": "2026-12-29T15:07:15Z",
  "latest": {
   "boe-autonomico|spain/valencia/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {
     "awaiting_text": 0,
-    "current": 252,
+    "current": 239,
     "gone": 0,
     "held": 263,
     "listed_without_text": 0,
     "newest_at_source": "BOE-A-2026-15683",
     "newest_in_repo": "BOE-A-2026-15683",
     "out_of_scope": 5,
-    "pending": 11,
+    "pending": 24,
     "repo": 263,
     "source_in_scope": 268
    },
-   "check_id": "es-boe-autonomico-20261222T151829Z",
+   "check_id": "es-boe-autonomico-20261229T150550Z",
    "commits": null,
    "corpus": "spain/valencia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-22T15:19:17Z",
+   "finished": "2026-12-29T15:07:14Z",
    "flags": [
     {
-     "detail": "8 norms new or updated at the BOE over 7 days ago are not here in that form",
+     "detail": "9 norms new or updated at the BOE over 7 days ago are not here in that form",
      "flag": "publish-lag"
     }
    ],
-   "gap": 16,
-   "note": "the BOE's list of 12516 consolidated norms (8886 Estatal, 3630 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261222T150606Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "gap": 29,
+   "note": "the BOE's list of 12523 consolidated norms (8891 Estatal, 3632 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261229T150550Z); this repository's data run to 2026-10-30; 5 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 29,
+   "requests": 12,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-22T12:47:42Z",
+   "snapshot": "2026-12-29T12:51:20Z",
    "source": "boe-autonomico",
-   "started": "2026-12-22T15:18:29Z",
+   "started": "2026-12-29T15:05:50Z",
    "unexplained": 0,
    "verify": null
   }
