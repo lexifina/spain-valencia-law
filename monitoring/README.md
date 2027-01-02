@@ -6,7 +6,7 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Comunitat Valenciana: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-29 15:07 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 12 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 29 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2027-01-02 15:07 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 11 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 29 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
@@ -18,6 +18,23 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:05](checks/2027-01.md#es-boe-autonomico-20270102t150544z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 14:05](checks/2027-01.md#es-boe-autonomico-20270102t140544z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 13:05](checks/2027-01.md#es-boe-autonomico-20270102t130545z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 12:05](checks/2027-01.md#es-boe-autonomico-20270102t120533z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 11:05](checks/2027-01.md#es-boe-autonomico-20270102t110534z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 10:05](checks/2027-01.md#es-boe-autonomico-20270102t100534z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-02 08:59](checks/2027-01.md#es-boe-autonomico-20270102t085925z) | boe-autonomico | 12 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 14:06](checks/2027-01.md#es-boe-autonomico-20270101t140620z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 13:06](checks/2027-01.md#es-boe-autonomico-20270101t130620z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 12:06](checks/2027-01.md#es-boe-autonomico-20270101t120619z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 11:06](checks/2027-01.md#es-boe-autonomico-20270101t110620z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 10:06](checks/2027-01.md#es-boe-autonomico-20270101t100619z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 09:06](checks/2027-01.md#es-boe-autonomico-20270101t090620z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 08:06](checks/2027-01.md#es-boe-autonomico-20270101t080620z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2027-01-01 06:09](checks/2027-01.md#es-boe-autonomico-20270101t060920z) | boe-autonomico | 12 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-31 11:08](checks/2026-12.md#es-boe-autonomico-20261231t110807z) | boe-autonomico | 11 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-31 06:55](checks/2026-12.md#es-boe-autonomico-20261231t065549z) | boe-autonomico | 13 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-29 15:05](checks/2026-12.md#es-boe-autonomico-20261229t150550z) | boe-autonomico | 12 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-29 14:06](checks/2026-12.md#es-boe-autonomico-20261229t140605z) | boe-autonomico | 12 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-29 13:06](checks/2026-12.md#es-boe-autonomico-20261229t130605z) | boe-autonomico | 12 | 0 | 0 | 0 | 29 (0) | la comprobación falló `publish-lag` | — |
@@ -174,42 +191,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-12-04 08:15](checks/2026-12.md#es-boe-autonomico-20261204t081527z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-04 06:32](checks/2026-12.md#es-boe-autonomico-20261204t063230z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-03 15:15](checks/2026-12.md#es-boe-autonomico-20261203t151518z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 14:15](checks/2026-12.md#es-boe-autonomico-20261203t141515z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 13:15](checks/2026-12.md#es-boe-autonomico-20261203t131528z) | boe-autonomico | 26 | 0 | 1 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 12:15](checks/2026-12.md#es-boe-autonomico-20261203t121514z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 11:15](checks/2026-12.md#es-boe-autonomico-20261203t111515z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 10:15](checks/2026-12.md#es-boe-autonomico-20261203t101541z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 09:14](checks/2026-12.md#es-boe-autonomico-20261203t091447z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 08:15](checks/2026-12.md#es-boe-autonomico-20261203t081516z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-03 06:32](checks/2026-12.md#es-boe-autonomico-20261203t063206z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 15:15](checks/2026-12.md#es-boe-autonomico-20261202t151540z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 14:15](checks/2026-12.md#es-boe-autonomico-20261202t141504z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 13:15](checks/2026-12.md#es-boe-autonomico-20261202t131529z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 12:15](checks/2026-12.md#es-boe-autonomico-20261202t121517z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 11:15](checks/2026-12.md#es-boe-autonomico-20261202t111535z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 10:15](checks/2026-12.md#es-boe-autonomico-20261202t101534z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 09:14](checks/2026-12.md#es-boe-autonomico-20261202t091456z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 08:15](checks/2026-12.md#es-boe-autonomico-20261202t081523z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-02 06:31](checks/2026-12.md#es-boe-autonomico-20261202t063106z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 15:15](checks/2026-12.md#es-boe-autonomico-20261201t151512z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 14:15](checks/2026-12.md#es-boe-autonomico-20261201t141511z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 13:15](checks/2026-12.md#es-boe-autonomico-20261201t131520z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 12:15](checks/2026-12.md#es-boe-autonomico-20261201t121530z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 11:16](checks/2026-12.md#es-boe-autonomico-20261201t111606z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 09:16](checks/2026-12.md#es-boe-autonomico-20261201t091659z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 08:15](checks/2026-12.md#es-boe-autonomico-20261201t081520z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-12-01 06:35](checks/2026-12.md#es-boe-autonomico-20261201t063503z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 15:15](checks/2026-11.md#es-boe-autonomico-20261130t151511z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 14:11](checks/2026-11.md#es-boe-autonomico-20261130t141115z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 13:15](checks/2026-11.md#es-boe-autonomico-20261130t131523z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 12:16](checks/2026-11.md#es-boe-autonomico-20261130t121602z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 11:15](checks/2026-11.md#es-boe-autonomico-20261130t111548z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 10:15](checks/2026-11.md#es-boe-autonomico-20261130t101537z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 09:15](checks/2026-11.md#es-boe-autonomico-20261130t091509z) | boe-autonomico | 26 | 0 | 1 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 08:15](checks/2026-11.md#es-boe-autonomico-20261130t081510z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-30 06:27](checks/2026-11.md#es-boe-autonomico-20261130t062759z) | boe-autonomico | 27 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-29 16:15](checks/2026-11.md#es-boe-autonomico-20261129t161527z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
-| [2026-11-29 15:15](checks/2026-11.md#es-boe-autonomico-20261129t151513z) | boe-autonomico | 26 | 0 | 0 | 0 | 14 (0) | la comprobación falló `publish-lag` | — |
 
 ## Compruébelo usted mismo
 
